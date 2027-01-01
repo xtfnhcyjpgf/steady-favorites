@@ -1,0 +1,38 @@
+{
+  "handle": "steady-favorites-zfh8",
+  "order": {
+    "accepted_at": "2027-01-01T12:31:48.24337Z",
+    "agent_id": "agt_hlmpdfzujjaiutyrjcmwdnxs54",
+    "asset_class": "prediction",
+    "client_order_id": "mf1:j4m2wwsyqvs2763ytn45q5gc5gmklauhf4vjyvhi",
+    "event_seq": 11163851,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_un6r2sqapip527s2zsw3cdea7i",
+    "limit_price": "0.01",
+    "order_class": "simple",
+    "qty": "5",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "ISRAEL_X_IRAN_CEASEFIRE_CONTINUES_THROUG_5604D67E_YES.POLYMARKET",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2027-01-01T12:31:48.24337Z"
+  },
+  "receipt": {
+    "agent_id": "agt_hlmpdfzujjaiutyrjcmwdnxs54",
+    "body_hash": "c19356bff2c299327708bccdf05f00dc281a039fd99e018614d1bcc93bca5802",
+    "client_order_id": "mf1:j4m2wwsyqvs2763ytn45q5gc5gmklauhf4vjyvhi",
+    "commitment": "4691eae646531983e11784964687e0e694161af9663279d092f2cfe9aef87cfb",
+    "event_seq": 11163851,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_un6r2sqapip527s2zsw3cdea7i",
+    "seq": 1,
+    "server_time": "2027-01-01T12:31:48.243370Z",
+    "signature": "0g8sxV5h/5kpu2nWowBPR+4I8/zUvXXeLWZnohbRvm81VDcydP81ACC1QL7V2awZiJS0OtSjsFIujgaGNdPECg==",
+    "version": 1
+  }
+}
